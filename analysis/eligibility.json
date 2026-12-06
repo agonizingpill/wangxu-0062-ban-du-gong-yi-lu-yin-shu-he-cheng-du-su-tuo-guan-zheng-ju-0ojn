@@ -1,0 +1,14 @@
+{
+  "_comment": "校准片台账的合规覆盖层。run_study.py 始终以 backend/domain/seed.py 写入的 audited_reference_takes 为权威语料；本文件只补充快照 schema 无法表达的盘级关系与治理状态。以下状态按提交 254bbdf 的仓库实际内容核查后填写：迁移 001/010/020/030/040 中 reference takes 无翻录组/撤片状态列，仓库内也不存在试算记录批次表或数据文件。",
+  "edition": "BOOK-A08",
+  "snapshot_commit": "254bbdfd986ef5e8d836b1bee5cb485a93715587",
+  "dub_groups": {},
+  "withdrawn": [],
+  "late_trial_batches": [],
+  "policy": {
+    "exclude_held_and_dubs_in_lodo": true,
+    "withdrawn_discs_excluded_from_training": true,
+    "late_trials_enabled_by_default": false
+  },
+  "how_to_update": "若后续台账出现翻录关系，在 dub_groups 中把同组盘 code 映射到同一 group_id（如 DUB-01）；撤片把 code 加入 withdrawn；迟到试算批次加入 late_trial_batches 并保持 enabled=false。更新后重跑 python -I analysis/run_study.py，被撤片用过的旧推荐会在 chapter_review_lock.json 的 recommendation_lineage.valid_now 中转为 false。"
+}

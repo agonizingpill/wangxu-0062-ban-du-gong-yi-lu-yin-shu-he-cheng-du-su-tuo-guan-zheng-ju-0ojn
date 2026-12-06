@@ -1,0 +1,191 @@
+{
+  "note": "对在册 5 条序列取不等长前缀的受控探针；速率数据全部来自 seed.py，未伪造。",
+  "length_unit": "rate_windows_per_disc",
+  "scenarios": {
+    "snapshot_equal_18": {
+      "lengths": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "window_equal": {
+        "mean_of_per_disc_mae_wps": 0.067485,
+        "max_per_disc_mae_wps": 0.076596,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.076596,
+          "NARRATION-REF-02": 0.063763,
+          "NARRATION-REF-03": 0.065546,
+          "NARRATION-REF-04": 0.062095,
+          "NARRATION-REF-05": 0.069423
+        }
+      },
+      "disc_equal": {
+        "mean_of_per_disc_mae_wps": 0.067485,
+        "max_per_disc_mae_wps": 0.076596,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.076596,
+          "NARRATION-REF-02": 0.063763,
+          "NARRATION-REF-03": 0.065546,
+          "NARRATION-REF-04": 0.062095,
+          "NARRATION-REF-05": 0.069423
+        }
+      },
+      "delta_disc_minus_window": {
+        "mean_mae_wps": 0.0,
+        "max_mae_wps": 0.0
+      }
+    },
+    "mild_disparity": {
+      "lengths": [
+        18,
+        16,
+        14,
+        12,
+        10
+      ],
+      "window_equal": {
+        "mean_of_per_disc_mae_wps": 0.066579,
+        "max_per_disc_mae_wps": 0.078545,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.078545,
+          "NARRATION-REF-02": 0.07093,
+          "NARRATION-REF-03": 0.06479,
+          "NARRATION-REF-04": 0.061853,
+          "NARRATION-REF-05": 0.056779
+        }
+      },
+      "disc_equal": {
+        "mean_of_per_disc_mae_wps": 0.06642,
+        "max_per_disc_mae_wps": 0.07864,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.07864,
+          "NARRATION-REF-02": 0.070161,
+          "NARRATION-REF-03": 0.064425,
+          "NARRATION-REF-04": 0.062756,
+          "NARRATION-REF-05": 0.056119
+        }
+      },
+      "delta_disc_minus_window": {
+        "mean_mae_wps": -0.000159,
+        "max_mae_wps": 9.5e-05
+      }
+    },
+    "severe_disparity": {
+      "lengths": [
+        18,
+        15,
+        12,
+        9,
+        6
+      ],
+      "window_equal": {
+        "mean_of_per_disc_mae_wps": 0.065601,
+        "max_per_disc_mae_wps": 0.074784,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.074784,
+          "NARRATION-REF-02": 0.067064,
+          "NARRATION-REF-03": 0.056939,
+          "NARRATION-REF-04": 0.064192,
+          "NARRATION-REF-05": 0.065025
+        }
+      },
+      "disc_equal": {
+        "mean_of_per_disc_mae_wps": 0.065734,
+        "max_per_disc_mae_wps": 0.075158,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.075158,
+          "NARRATION-REF-02": 0.064901,
+          "NARRATION-REF-03": 0.058538,
+          "NARRATION-REF-04": 0.064679,
+          "NARRATION-REF-05": 0.065396
+        }
+      },
+      "delta_disc_minus_window": {
+        "mean_mae_wps": 0.000133,
+        "max_mae_wps": 0.000374
+      }
+    },
+    "one_long_dominant": {
+      "lengths": [
+        18,
+        10,
+        10,
+        10,
+        10
+      ],
+      "window_equal": {
+        "mean_of_per_disc_mae_wps": 0.065979,
+        "max_per_disc_mae_wps": 0.075452,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.075452,
+          "NARRATION-REF-02": 0.069681,
+          "NARRATION-REF-03": 0.065807,
+          "NARRATION-REF-04": 0.057564,
+          "NARRATION-REF-05": 0.061393
+        }
+      },
+      "disc_equal": {
+        "mean_of_per_disc_mae_wps": 0.066191,
+        "max_per_disc_mae_wps": 0.075452,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.075452,
+          "NARRATION-REF-02": 0.069455,
+          "NARRATION-REF-03": 0.067423,
+          "NARRATION-REF-04": 0.059373,
+          "NARRATION-REF-05": 0.059254
+        }
+      },
+      "delta_disc_minus_window": {
+        "mean_mae_wps": 0.000212,
+        "max_mae_wps": 0.0
+      }
+    },
+    "two_long_dominant": {
+      "lengths": [
+        18,
+        18,
+        10,
+        10,
+        10
+      ],
+      "window_equal": {
+        "mean_of_per_disc_mae_wps": 0.064924,
+        "max_per_disc_mae_wps": 0.073729,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.073729,
+          "NARRATION-REF-02": 0.068466,
+          "NARRATION-REF-03": 0.065947,
+          "NARRATION-REF-04": 0.056606,
+          "NARRATION-REF-05": 0.059871
+        }
+      },
+      "disc_equal": {
+        "mean_of_per_disc_mae_wps": 0.065202,
+        "max_per_disc_mae_wps": 0.074039,
+        "worst_disc": "NARRATION-REF-01",
+        "per_disc_mae_wps": {
+          "NARRATION-REF-01": 0.074039,
+          "NARRATION-REF-02": 0.069072,
+          "NARRATION-REF-03": 0.066731,
+          "NARRATION-REF-04": 0.059122,
+          "NARRATION-REF-05": 0.057047
+        }
+      },
+      "delta_disc_minus_window": {
+        "mean_mae_wps": 0.000278,
+        "max_mae_wps": 0.00031
+      }
+    }
+  }
+}

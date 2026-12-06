@@ -1,0 +1,74 @@
+{
+  "record_type": "model_enablement_and_chapter_review_submission",
+  "atomic_submission": true,
+  "generated_at_utc": "2026-12-06T02:18:17+00:00",
+  "snapshot_commit": "254bbdfd986ef5e8d836b1bee5cb485a93715587",
+  "edition": "BOOK-A08",
+  "chapter": "CHAPTER-F1",
+  "action": "同时提交：启用推荐加权方案 + CHAPTER-F1 章节送审筛查",
+  "recommended_weighting": "disc_equal",
+  "decision": {
+    "rule": "一项吃亏且另一项没占优的方案不得推荐（Pareto 支配过滤，误差越低越好）",
+    "delta_disc_minus_window": {
+      "mean_mae_wps": 0.0,
+      "max_mae_wps": 0.0
+    },
+    "disc_equal_dominated": false,
+    "window_equal_dominated": false,
+    "recommended": "disc_equal",
+    "verdict": "两方案在快照等长语料上指标持平（无支配关系）；按任务前提“长短悬殊”与盘级宏平均/最差盘目标口径，启用与评估口径一致的按原盘等权"
+  },
+  "locked_model": {
+    "estimator": "sklearn.linear_model.HuberRegressor",
+    "epsilon": 1.35,
+    "max_iter": 500,
+    "ar_lag": 2,
+    "coefficients": [
+      -0.480467,
+      -0.091781
+    ],
+    "intercept": 3.941125,
+    "scale": 0.061252,
+    "anomaly_threshold_wps": 0.5,
+    "reference_rows": 80,
+    "reference_discs": [
+      "NARRATION-REF-01",
+      "NARRATION-REF-02",
+      "NARRATION-REF-03",
+      "NARRATION-REF-04",
+      "NARRATION-REF-05"
+    ],
+    "pair_counts_by_disc": {
+      "NARRATION-REF-01": 16,
+      "NARRATION-REF-02": 16,
+      "NARRATION-REF-03": 16,
+      "NARRATION-REF-04": 16,
+      "NARRATION-REF-05": 16
+    },
+    "training_digest": "75a295fb95fee16a4d9049045c73e1f48f0b07f5da2d3540eb607e76ef770dee"
+  },
+  "screening_lock": {
+    "scope": "整章 CHAPTER-F1 的全部连续窗（含前两窗滞后输入约定）",
+    "rule": "送审落定后整章按本锁定模型筛查；送审后不得静默重训或换模型，如需变更须重新提交并生成新的 training_digest",
+    "app_counterpart": "backend/domain/chapter_review.py: chapter_rate_reviews (ar_coefficients, threshold, reference_rows, training_digest)"
+  },
+  "recommendation_lineage": {
+    "used_discs": [
+      "NARRATION-REF-01",
+      "NARRATION-REF-02",
+      "NARRATION-REF-03",
+      "NARRATION-REF-04",
+      "NARRATION-REF-05"
+    ],
+    "registry_state": {
+      "dub_groups_registered": {},
+      "withdrawn_discs": [],
+      "late_trial_batches_disabled": [],
+      "late_trial_batches_total": 0,
+      "rule": "被留盘及其翻录同组、撤片全部排除出训练；enabled=false 的迟到试算批次不读入、不启用"
+    },
+    "valid_now": true,
+    "invalidation_rule": "若此后任一 used_disc 被标记撤片，本推荐立即失效，不得启用；须按剔除后的语料重跑 LODO 并重新送审",
+    "late_trial_records_used": false
+  }
+}
